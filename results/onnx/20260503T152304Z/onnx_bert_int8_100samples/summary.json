@@ -1,0 +1,20 @@
+{
+  "service": "onnx",
+  "scenario": "onnx_bert_int8_100samples",
+  "models": [
+    "bert_int8"
+  ],
+  "sample_count": 100,
+  "num_requests": 373,
+  "num_failures": 0,
+  "fail_ratio": 0.0,
+  "avg_response_time": 673.28151873185,
+  "median_response_time": 690,
+  "min_response_time": 191.64997400002903,
+  "max_response_time": 1208.964527999342,
+  "p95_response_time": 920,
+  "p99_response_time": 1100,
+  "current_rps": 6.5,
+  "current_fail_per_sec": 0.0,
+  "processed_samples_total": 37300
+}

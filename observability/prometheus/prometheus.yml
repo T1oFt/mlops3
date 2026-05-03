@@ -1,0 +1,28 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: onnx-api
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - onnx-api:3000
+
+  - job_name: native-api
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - native-api:3000
+
+  - job_name: loadtest
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - loadtest:9101
+
+  - job_name: loadtest-kafka
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - loadtest-kafka:9102

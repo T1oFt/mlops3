@@ -1,0 +1,130 @@
+[
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_100samples",
+    "topic": "mlops3.onnx.onnx-bert-100samples",
+    "models": [
+      "bert"
+    ],
+    "sample_count": 100,
+    "num_requests": 248,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 1067.2909076855713,
+    "median_response_time": 1100,
+    "min_response_time": 275.73961400048574,
+    "max_response_time": 1818.579499002226,
+    "p95_response_time": 1500,
+    "p99_response_time": 1700,
+    "current_rps": 4.0,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 24800
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_1samples",
+    "topic": "mlops3.onnx.onnx-bert-1samples",
+    "models": [
+      "bert"
+    ],
+    "sample_count": 1,
+    "num_requests": 1983,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 22.883976043877666,
+    "median_response_time": 15,
+    "min_response_time": 9.416504002729198,
+    "max_response_time": 266.87800400031847,
+    "p95_response_time": 56,
+    "p99_response_time": 87,
+    "current_rps": 34.1,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 1983
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_lr_100samples",
+    "topic": "mlops3.onnx.onnx-lr-100samples",
+    "models": [
+      "lr"
+    ],
+    "sample_count": 100,
+    "num_requests": 2224,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 7.598073752660639,
+    "median_response_time": 5,
+    "min_response_time": 3.2019020000007004,
+    "max_response_time": 150.85090700085857,
+    "p95_response_time": 22,
+    "p99_response_time": 35,
+    "current_rps": 38.4,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 222400
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_lr_1samples",
+    "topic": "mlops3.onnx.onnx-lr-1samples",
+    "models": [
+      "lr"
+    ],
+    "sample_count": 1,
+    "num_requests": 2271,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 4.3067097296262515,
+    "median_response_time": 4,
+    "min_response_time": 2.404769998975098,
+    "max_response_time": 95.53415399932419,
+    "p95_response_time": 6,
+    "p99_response_time": 11,
+    "current_rps": 39.1,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2271
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_lr_bert_100samples",
+    "topic": "mlops3.onnx.onnx-lr-bert-100samples",
+    "models": [
+      "lr",
+      "bert"
+    ],
+    "sample_count": 100,
+    "num_requests": 422,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 572.8285335759184,
+    "median_response_time": 570,
+    "min_response_time": 4.476100999454502,
+    "max_response_time": 1481.64078300033,
+    "p95_response_time": 1000,
+    "p99_response_time": 1200,
+    "current_rps": 7.8,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 42200
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_lr_bert_1samples",
+    "topic": "mlops3.onnx.onnx-lr-bert-1samples",
+    "models": [
+      "lr",
+      "bert"
+    ],
+    "sample_count": 1,
+    "num_requests": 2136,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 11.244557250416817,
+    "median_response_time": 10,
+    "min_response_time": 2.7412509989517275,
+    "max_response_time": 116.32892799752881,
+    "p95_response_time": 30,
+    "p99_response_time": 56,
+    "current_rps": 36.2,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2136
+  }
+]

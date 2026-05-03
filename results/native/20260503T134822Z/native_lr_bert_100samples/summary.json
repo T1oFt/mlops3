@@ -1,0 +1,21 @@
+{
+  "service": "native",
+  "scenario": "native_lr_bert_100samples",
+  "models": [
+    "lr",
+    "bert"
+  ],
+  "sample_count": 100,
+  "num_requests": 634,
+  "num_failures": 0,
+  "fail_ratio": 0.0,
+  "avg_response_time": 343.74594918611473,
+  "median_response_time": 340,
+  "min_response_time": 4.32297500083223,
+  "max_response_time": 828.0109509996691,
+  "p95_response_time": 640,
+  "p99_response_time": 740,
+  "current_rps": 11.2,
+  "current_fail_per_sec": 0.0,
+  "processed_samples_total": 63400
+}

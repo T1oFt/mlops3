@@ -1,0 +1,7 @@
+models:
+  lr:
+    pickle: /app/models/LRModel
+  bert:
+    transformers: /app/models/bert
+settings:
+  bert_output_default: binary

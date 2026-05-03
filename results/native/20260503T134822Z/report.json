@@ -1,0 +1,124 @@
+[
+  {
+    "service": "native",
+    "scenario": "native_bert_100samples",
+    "models": [
+      "bert"
+    ],
+    "sample_count": 100,
+    "num_requests": 362,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 696.7124688701301,
+    "median_response_time": 700,
+    "min_response_time": 185.16255200120213,
+    "max_response_time": 869.1163349994895,
+    "p95_response_time": 790,
+    "p99_response_time": 820,
+    "current_rps": 6.0,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 36200
+  },
+  {
+    "service": "native",
+    "scenario": "native_bert_1samples",
+    "models": [
+      "bert"
+    ],
+    "sample_count": 1,
+    "num_requests": 1867,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 33.610962013932514,
+    "median_response_time": 28,
+    "min_response_time": 18.323770000279183,
+    "max_response_time": 284.28351799993834,
+    "p95_response_time": 61,
+    "p99_response_time": 84,
+    "current_rps": 31.1,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 1867
+  },
+  {
+    "service": "native",
+    "scenario": "native_lr_100samples",
+    "models": [
+      "lr"
+    ],
+    "sample_count": 100,
+    "num_requests": 2243,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 5.694659900996107,
+    "median_response_time": 5,
+    "min_response_time": 3.5601710005721543,
+    "max_response_time": 214.82656899934227,
+    "p95_response_time": 7,
+    "p99_response_time": 9,
+    "current_rps": 38.0,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 224300
+  },
+  {
+    "service": "native",
+    "scenario": "native_lr_1samples",
+    "models": [
+      "lr"
+    ],
+    "sample_count": 1,
+    "num_requests": 2278,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 4.991669581643222,
+    "median_response_time": 4,
+    "min_response_time": 2.951340999061358,
+    "max_response_time": 192.97698799891805,
+    "p95_response_time": 6,
+    "p99_response_time": 8,
+    "current_rps": 38.0,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2278
+  },
+  {
+    "service": "native",
+    "scenario": "native_lr_bert_100samples",
+    "models": [
+      "lr",
+      "bert"
+    ],
+    "sample_count": 100,
+    "num_requests": 634,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 343.74594918611473,
+    "median_response_time": 340,
+    "min_response_time": 4.32297500083223,
+    "max_response_time": 828.0109509996691,
+    "p95_response_time": 640,
+    "p99_response_time": 740,
+    "current_rps": 11.2,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 63400
+  },
+  {
+    "service": "native",
+    "scenario": "native_lr_bert_1samples",
+    "models": [
+      "lr",
+      "bert"
+    ],
+    "sample_count": 1,
+    "num_requests": 2038,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 20.38878887342042,
+    "median_response_time": 21,
+    "min_response_time": 3.164396999636665,
+    "max_response_time": 217.86205799980962,
+    "p95_response_time": 48,
+    "p99_response_time": 70,
+    "current_rps": 35.2,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2038
+  }
+]

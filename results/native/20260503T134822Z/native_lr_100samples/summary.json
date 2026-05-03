@@ -1,0 +1,20 @@
+{
+  "service": "native",
+  "scenario": "native_lr_100samples",
+  "models": [
+    "lr"
+  ],
+  "sample_count": 100,
+  "num_requests": 2243,
+  "num_failures": 0,
+  "fail_ratio": 0.0,
+  "avg_response_time": 5.694659900996107,
+  "median_response_time": 5,
+  "min_response_time": 3.5601710005721543,
+  "max_response_time": 214.82656899934227,
+  "p95_response_time": 7,
+  "p99_response_time": 9,
+  "current_rps": 38.0,
+  "current_fail_per_sec": 0.0,
+  "processed_samples_total": 224300
+}

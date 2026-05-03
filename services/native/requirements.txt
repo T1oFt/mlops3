@@ -1,0 +1,7 @@
+bentoml
+PyYAML
+numpy
+scikit-learn
+transformers<5
+torch
+prometheus-client

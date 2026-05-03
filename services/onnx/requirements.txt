@@ -1,0 +1,6 @@
+bentoml
+PyYAML
+numpy
+onnxruntime
+tokenizers
+prometheus-client

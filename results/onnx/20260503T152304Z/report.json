@@ -1,0 +1,162 @@
+[
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_100samples",
+    "models": [
+      "bert"
+    ],
+    "sample_count": 100,
+    "num_requests": 253,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 1054.5453691620457,
+    "median_response_time": 1100,
+    "min_response_time": 253.94158100243658,
+    "max_response_time": 1463.1923619999725,
+    "p95_response_time": 1400,
+    "p99_response_time": 1400,
+    "current_rps": 3.9,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 25300
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_1samples",
+    "models": [
+      "bert"
+    ],
+    "sample_count": 1,
+    "num_requests": 2006,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 21.667674155557787,
+    "median_response_time": 14,
+    "min_response_time": 9.53072899937979,
+    "max_response_time": 190.90573900029995,
+    "p95_response_time": 53,
+    "p99_response_time": 90,
+    "current_rps": 33.9,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2006
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_int8_100samples",
+    "models": [
+      "bert_int8"
+    ],
+    "sample_count": 100,
+    "num_requests": 373,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 673.28151873185,
+    "median_response_time": 690,
+    "min_response_time": 191.64997400002903,
+    "max_response_time": 1208.964527999342,
+    "p95_response_time": 920,
+    "p99_response_time": 1100,
+    "current_rps": 6.5,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 37300
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_int8_1samples",
+    "models": [
+      "bert_int8"
+    ],
+    "sample_count": 1,
+    "num_requests": 2158,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 11.493096037541012,
+    "median_response_time": 8,
+    "min_response_time": 5.712502999813296,
+    "max_response_time": 134.2756520025432,
+    "p95_response_time": 28,
+    "p99_response_time": 55,
+    "current_rps": 36.6,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2158
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_o2_100samples",
+    "models": [
+      "bert_o2"
+    ],
+    "sample_count": 100,
+    "num_requests": 264,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 1006.8064195455449,
+    "median_response_time": 1000,
+    "min_response_time": 344.40280399940093,
+    "max_response_time": 1415.2878669992788,
+    "p95_response_time": 1200,
+    "p99_response_time": 1300,
+    "current_rps": 4.1,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 26400
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_bert_o2_1samples",
+    "models": [
+      "bert_o2"
+    ],
+    "sample_count": 1,
+    "num_requests": 2035,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 18.876011765115287,
+    "median_response_time": 12,
+    "min_response_time": 8.78432199897361,
+    "max_response_time": 139.75192599900765,
+    "p95_response_time": 47,
+    "p99_response_time": 75,
+    "current_rps": 33.9,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2035
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_lr_100samples",
+    "models": [
+      "lr"
+    ],
+    "sample_count": 100,
+    "num_requests": 2213,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 8.15944814005108,
+    "median_response_time": 5,
+    "min_response_time": 3.1210599991027266,
+    "max_response_time": 124.43723199976375,
+    "p95_response_time": 23,
+    "p99_response_time": 34,
+    "current_rps": 37.1,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 221300
+  },
+  {
+    "service": "onnx",
+    "scenario": "onnx_lr_1samples",
+    "models": [
+      "lr"
+    ],
+    "sample_count": 1,
+    "num_requests": 2300,
+    "num_failures": 0,
+    "fail_ratio": 0.0,
+    "avg_response_time": 4.549533982551467,
+    "median_response_time": 4,
+    "min_response_time": 2.480874998582294,
+    "max_response_time": 128.64642599743092,
+    "p95_response_time": 6,
+    "p99_response_time": 9,
+    "current_rps": 38.9,
+    "current_fail_per_sec": 0.0,
+    "processed_samples_total": 2300
+  }
+]

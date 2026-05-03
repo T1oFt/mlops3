@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: mlops3
+    orgId: 1
+    folder: MLOps3
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

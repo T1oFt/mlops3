@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+skl2onnx
+onnx
+transformers<5
+torch
+optimum[onnxruntime]

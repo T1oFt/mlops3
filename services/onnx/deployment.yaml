@@ -1,0 +1,11 @@
+models:
+  lr:
+    onnx: /app/onnx_models/lr/LRModel.onnx
+  bert:
+    onnx: /app/onnx_models/bert
+  bert_o2:
+    onnx: /app/onnx_models/bert_o2
+  bert_int8:
+    onnx: /app/onnx_models/bert_int8
+settings:
+  bert_output_default: binary

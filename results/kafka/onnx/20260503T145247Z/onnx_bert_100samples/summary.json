@@ -1,0 +1,21 @@
+{
+  "service": "onnx",
+  "scenario": "onnx_bert_100samples",
+  "topic": "mlops3.onnx.onnx-bert-100samples",
+  "models": [
+    "bert"
+  ],
+  "sample_count": 100,
+  "num_requests": 248,
+  "num_failures": 0,
+  "fail_ratio": 0.0,
+  "avg_response_time": 1067.2909076855713,
+  "median_response_time": 1100,
+  "min_response_time": 275.73961400048574,
+  "max_response_time": 1818.579499002226,
+  "p95_response_time": 1500,
+  "p99_response_time": 1700,
+  "current_rps": 4.0,
+  "current_fail_per_sec": 0.0,
+  "processed_samples_total": 24800
+}

@@ -1,0 +1,20 @@
+{
+  "service": "onnx",
+  "scenario": "onnx_lr_1samples",
+  "models": [
+    "lr"
+  ],
+  "sample_count": 1,
+  "num_requests": 2300,
+  "num_failures": 0,
+  "fail_ratio": 0.0,
+  "avg_response_time": 4.549533982551467,
+  "median_response_time": 4,
+  "min_response_time": 2.480874998582294,
+  "max_response_time": 128.64642599743092,
+  "p95_response_time": 6,
+  "p99_response_time": 9,
+  "current_rps": 38.9,
+  "current_fail_per_sec": 0.0,
+  "processed_samples_total": 2300
+}
